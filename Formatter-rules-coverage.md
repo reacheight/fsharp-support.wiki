@@ -1,16 +1,34 @@
 - [ ] Indents
   - [ ] Type declarations
-  - [ ] Modules and namespaces
+    - [ ] union
+      - [x] cases
+    - [ ] enum
+      - [x] cases
+    - [ ] record
+      - [x] field decls
+  - [x] Modules and namespaces
     - [x] Nested module declaration
-  - [ ] Module members
+  - [x] Module members
     - [x] let declarations
+  - [x] Bindings
+    - [x] Top binding
+    - [x] Local binding
   - [ ] Expressions
     - [x] for
     - [x] for each
     - [x] while
     - [x] do
-    - [x] match
+    - [ ] match
+      - [ ] TODO: mark match clause list or 'match .. with' as a separate node
+    - [x] match clause
     - [x] if then
     - [x] elif else
     - [x] try
-    - [x] 
+    - [x] comp
+    - [x] try with
+    - [x] try finally
+    - [x] lambda
+    - [ ] record
+      - [x] bindings align
+      - [ ] base type (mb divide to a separate node)
+      - [ ] copy info
