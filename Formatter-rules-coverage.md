@@ -20,7 +20,9 @@
     - [x] do
     - [ ] match
       - [ ] TODO: mark match clause list or 'match .. with' as a separate node
-    - [x] match clause
+    - [ ] match clause
+      - [ ] when expr
+      - [x] clause body
     - [x] if then
     - [x] elif else
     - [x] try
