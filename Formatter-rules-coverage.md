@@ -21,7 +21,7 @@
     - [ ] match
       - [ ] TODO: mark match clause list or 'match .. with' as a separate node
     - [ ] match clause
-      - [ ] when expr
+      - [x] when expr
       - [x] clause body
     - [x] if then
     - [ ] elif else
