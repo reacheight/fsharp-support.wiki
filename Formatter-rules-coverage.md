@@ -24,7 +24,8 @@
       - [ ] when expr
       - [x] clause body
     - [x] if then
-    - [x] elif else
+    - [ ] elif else
+      - [ ] bug when else expr should'nt be indented
     - [x] try
     - [x] comp
     - [x] try with
