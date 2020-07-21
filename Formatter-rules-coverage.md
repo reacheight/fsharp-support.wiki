@@ -30,7 +30,8 @@
       - [ ] bug when else expr should'nt be indented
     - [x] try
     - [x] comp
-    - [x] try with
+    - [ ] try with
+      - [ ] align clauses?
     - [x] try finally
     - [x] lambda
     - [ ] record
