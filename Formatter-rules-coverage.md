@@ -35,6 +35,7 @@
       - [x] bindings align
       - [ ] base type (mb divide to a separate node)
       - [ ] copy info
+      - [ ] move semicolons out of bindings
     - [ ] seq expr
       - [ ] dont indent closing bracket if there is line break before it
       - [x] expr alignment
