@@ -6,6 +6,8 @@
       - [x] cases
     - [ ] record
       - [x] field decls
+    - [ ] other types
+  - [ ] Type members
   - [x] Modules and namespaces
     - [x] Nested module declaration
   - [x] Module members
