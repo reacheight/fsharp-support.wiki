@@ -38,6 +38,7 @@
       - [ ] base type (mb divide to a separate node)
       - [ ] copy info
       - [ ] move semicolons out of bindings
-    - [ ] seq expr
-      - [ ] dont indent closing bracket if there is line break before it
+    - [x] seq expr
       - [x] expr alignment
+    - [ ] arrayOrList expr
+      - [ ] dont indent closing bracket if there is line break before it
