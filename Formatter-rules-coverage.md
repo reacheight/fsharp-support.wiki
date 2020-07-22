@@ -13,8 +13,9 @@
   - [x] Module members
     - [x] let declarations
   - [x] Bindings
-    - [x] Top binding
-    - [x] Local binding
+    - [ ] Top binding
+    - [ ] Local binding
+      - [ ] binding includes comments before body expr, so indenting binding (in let declarations) means indenting this comment, then body expr indents once more
   - [ ] Expressions
     - [x] for
     - [x] for each
