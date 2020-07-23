@@ -46,3 +46,6 @@
       - [x] expr alignment
     - [ ] arrayOrList expr
       - [ ] dont indent closing bracket if there is line break before it
+    - [x] binary app
+      - [x] operand alignment
+      - [x] deindent pipe operators
