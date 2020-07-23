@@ -1,4 +1,5 @@
 - [ ] Indents
+  - [ ] comments
   - [ ] Type declarations
     - [ ] union
       - [x] cases
