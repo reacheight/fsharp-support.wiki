@@ -13,7 +13,7 @@
     - [x] Nested module declaration
   - [x] Module members
     - [x] let declarations
-  - [x] Bindings
+  - [] Bindings
     - [ ] Top binding
     - [ ] Local binding
       - [ ] binding includes comments before body expr, so indenting binding (in let declarations) means indenting this comment, then body expr 
