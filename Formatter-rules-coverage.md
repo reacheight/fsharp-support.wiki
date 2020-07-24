@@ -51,3 +51,5 @@ indents once more
     - [x] binary app
       - [x] operand alignment
       - [x] deindent pipe operators
+    - [ ] prefix app
+      - [ ] chain calls
