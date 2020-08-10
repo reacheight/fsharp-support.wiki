@@ -17,6 +17,7 @@
     - [ ] Top binding
     - [ ] Local binding
       - [ ] binding includes comments before body expr, so indenting binding (in let declarations) means indenting this comment, then body expr 
+      - [ ] do keyword is in the binding, not in the expression
 indents once more
       - [ ] return info
       - [ ] rec
